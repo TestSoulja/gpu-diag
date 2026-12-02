@@ -13,6 +13,10 @@ stop.flag
 fix-backup.json
 GPU-DIAG/
 
+# agent instructions: kept locally, never published
+# repository is public, and agent files (absolute paths, release routine) are not
+AGENTS.md
+
 # Windows / editors
 Thumbs.db
 desktop.ini
